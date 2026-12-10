@@ -1,0 +1,17 @@
+{
+  "shots": 4000,
+  "backend": "ibm_marrakesh",
+  "num_qubits": 156,
+  "job_id": "dcdbtkahqbjc73adp0ng",
+  "date": "2026-12-11",
+  "simulator": {
+    "00": 2005,
+    "11": 1995
+  },
+  "hardware": {
+    "00": 1932,
+    "01": 57,
+    "10": 62,
+    "11": 1949
+  }
+}
